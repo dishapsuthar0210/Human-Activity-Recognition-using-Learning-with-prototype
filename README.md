@@ -1,0 +1,1 @@
+# Human-Activity-Recognition-using-Learning-with-prototype
